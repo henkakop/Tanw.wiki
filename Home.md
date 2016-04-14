@@ -6,5 +6,5 @@ Remember, that perfection is not required and that it is a work in progress. You
 
 # How to start contributing?
 
-* Github users: If you are already on Github, you can edit this Wiki right away.
+* Github users: If you are already on Github, drop us a mail/message and we will add you as contributor.
 * New to Github: You will have to create a Github ID (it is free) and find us. You may like to go and read few basics from [Github Knowledgebase/Help page](https://help.github.com/).
